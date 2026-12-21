@@ -1,0 +1,27 @@
+# Локальное окружение Python и настройки IDE
+.venv/
+venv/
+.vscode/
+.env
+.env.*
+!.env.example
+
+# Кэш Python и контрольные точки Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Ноутбук скачивает исходные данные при первом запуске
+/data/raw/
+
+# Временные файлы Word и Excel
+~$*
+*.tmp
+
+# Служебные файлы Windows и macOS
+Thumbs.db
+Desktop.ini
+.DS_Store

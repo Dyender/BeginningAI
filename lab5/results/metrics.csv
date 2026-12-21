@@ -1,0 +1,3 @@
+﻿model;correct;total;accuracy
+MultinomialNB;5982;6278;0,9528512265052564
+LogisticRegression;6015;6278;0,9581076776043326
